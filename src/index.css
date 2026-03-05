@@ -68,45 +68,6 @@ button {
   color: var(--clr-6);
 }
 
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1rem;
-  background: #111;
-  color: white;
-}
-
-.burger {
-  background: none;
-  border: none;
-  color: var(--clr-6);
-  font-size: 1.5rem;
-  cursor: pointer;
-}
-
-.nav-liens {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: none;
-  flex-direction: column;
-  background: #222;
-}
-
-.nav-liens li {
-  padding: 1rem;
-}
-
-.nav-liens a {
-  color: white;
-  text-decoration: none;
-}
-
-/* Classe active */
-.nav-liens.active {
-  display: flex;
-}
 section {
   min-height: 100vh;
   padding: 4rem 2rem;

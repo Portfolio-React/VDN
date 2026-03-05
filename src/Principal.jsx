@@ -60,7 +60,7 @@ function Principal(props) {
         </article>
       </section>
 
-      <section id="#5">
+      <section id="5">
         <h2>5</h2>
         <article>
           <div classNames="cadreImg"></div>

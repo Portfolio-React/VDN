@@ -1,4 +1,5 @@
 import "./Entete.css";
+import NavBar from "./NavBar";
 
 function Entete(props) {
   return (
@@ -7,30 +8,7 @@ function Entete(props) {
         <h1>La voie du Nexus</h1>
         <p className="sous-titre">VDN Gaming</p>
       </div>
-
-      <button className="burger" id="burger">
-        <i className="fa-solid fa-bars"></i>
-      </button>
-
-      <nav className="navBar">
-        <ul className="nav-liens" id="liens">
-          <li>
-            <a href="#1">1</a>
-          </li>
-          <li>
-            <a href="#2">2</a>
-          </li>
-          <li>
-            <a href="#3">3</a>
-          </li>
-          <li>
-            <a href="#4">4</a>
-          </li>
-          <li>
-            <a href="#5">5</a>
-          </li>
-        </ul>
-      </nav>
+      <NavBar />
     </header>
   );
 }
