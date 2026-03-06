@@ -13,8 +13,7 @@ function Principal(props) {
       </section>
       <section id="2">
         <h2>Synopsis</h2>
-        <article>
-          <div className="cadreImg"></div>
+        <article className="synopsis">
           <p>
             Il y a des milliers d'années, une météorite de glace s'est écrasée
             sur la planète, provoquant une montée des eaux et la chute des
@@ -26,6 +25,12 @@ function Principal(props) {
             voix étrange, Gilvex est appelé à plonger dans les ruines
             sous-marines pour retrouver la météorite.
           </p>
+          <div className="item">
+            <div className="temporaire">Image à venir</div>
+          </div>
+          <div className="item">
+            <div className="temporaire">Image à venir</div>
+          </div>
           <p>
             Une fois la météorite retrouvée, Gilvex utilisa le Nexus
             d'Obsidienne pour l'ouvrir et libéra l'entité qui lui parlait :
@@ -45,6 +50,12 @@ function Principal(props) {
             cristaux restants, ont tenté de le vaincre… mais aucun n'a réussi à
             l'anéantir définitivement.
           </p>
+          <div className="item">
+            <div className="temporaire">Image à venir</div>
+          </div>
+          <div className="item">
+            <div className="temporaire">Image à venir</div>
+          </div>
           <p>
             Des milliers d'années plus tard, les montagnes sont devenues
             surpeuplées. L'humanité s'adapte et construit des cités sur l'océan.
