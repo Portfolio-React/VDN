@@ -17,19 +17,19 @@ function NavBar() {
       <nav className="navBar">
         <ul className={`nav-liens ${menuOuvert ? "active" : ""}`}>
           <li>
-            <a href="#1">1</a>
+            <a href="#1">Le jeu</a>
           </li>
           <li>
-            <a href="#2">2</a>
+            <a href="#2">Synopsis</a>
           </li>
           <li>
-            <a href="#3">3</a>
+            <a href="#3">Annonces</a>
           </li>
           <li>
-            <a href="#4">4</a>
+            <a href="#4">Gallerie</a>
           </li>
           <li>
-            <a href="#5">5</a>
+            <a href="#5">L'équipe de développement</a>
           </li>
         </ul>
       </nav>

@@ -6,7 +6,83 @@ function Principal(props) {
   return (
     <main className="Principal">
       <section id="1">
-        <h2>Qui sont les développeurs</h2>
+        <h2>La voie du Nexus</h2>
+        {/* Ici il y aura la bannière avec Le titre, le type de jeu, les étiquettes descriptives, un lien non actif vers le jeu */}
+        {/* Une autre partie pourrais développer un peu les 5 mots */}
+        <p></p>
+      </section>
+      <section id="2">
+        <h2>Synopsis</h2>
+        <article>
+          <div className="cadreImg"></div>
+          <p>
+            Il y a des milliers d'années, une météorite de glace s'est écrasée
+            sur la planète, provoquant une montée des eaux et la chute des
+            civilisation. Les survivants ont fui vers les montagnes. Un
+            millénaire plus tard, un archéologue nommé Gilvex découvre un
+            cristal mystérieux : le Nexus d'Obsidienne. Fasciné, il le garde.
+            Peu à peu, le cristal lui envoie des visions de porteur de
+            fragments: le Nexus d'Émeraude et le Nexus d'Aurora. Poussé par une
+            voix étrange, Gilvex est appelé à plonger dans les ruines
+            sous-marines pour retrouver la météorite.
+          </p>
+          <p>
+            Une fois la météorite retrouvée, Gilvex utilisa le Nexus
+            d'Obsidienne pour l'ouvrir et libéra l'entité qui lui parlait :
+            Tartarus. Celui-ci lui promit le pouvoir d'arrêter les deux autres
+            porteurs des Nexus d'Aurora et d'Émeraude en échange de son corps.
+            Il lui révéla aussi que réunir les trois cristaux permettrait de
+            reformer le Nexus d'Oblivion, donnant une puissance divine. Manipulé
+            et persuadé de sauver le monde, Gilvex accepta. Mais Tartarus prit
+            le contrôle, remonta à la surface… et commença sa conquête.
+          </p>
+          <p>
+            Les deux porteurs de cristaux s'unirent contre lui et réussirent à
+            sceller Tartarus toujours dans le corps de Gilvex au fond de
+            l'océan. Dans un ultime geste pour se protéger, Tartarus fit
+            remonter les eaux et engloutit de nouveau les terres ancestrales. Au
+            fil des années, plusieurs duos de héros, choisis par les deux
+            cristaux restants, ont tenté de le vaincre… mais aucun n'a réussi à
+            l'anéantir définitivement.
+          </p>
+          <p>
+            Des milliers d'années plus tard, les montagnes sont devenues
+            surpeuplées. L'humanité s'adapte et construit des cités sur l'océan.
+            C'est à cette époque qu'émergent deux nouveaux héros : Aïron,
+            technicien des infrastructures sous-marines, et Maxina, ingénieure
+            spécialisée en équipement d'exploration. Après avoir retrouvé les
+            Nexus d'Aurora et d'Émeraude, guidés par les souvenirs des anciens
+            porteurs, ils plongent vers les abysses, déterminés à mettre fin une
+            fois pour toutes à Tartarus.
+          </p>
+        </article>
+      </section>
+
+      <section id="3">
+        <h2>Annonces</h2>
+        <p>Restez à l'affût des dernières mises à jour et annonces du jeu.</p>
+        <article>{/* ici il y aura le dev blog */}</article>
+      </section>
+
+      <section id="4">
+        <h2>Gallerie</h2>
+        <article>
+          <div className="cadreImg"></div>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut tempora
+            laudantium vitae quia earum ab eaque corporis optio quidem, at
+            obcaecati officiis magnam eius saepe autem iure rerum. Culpa
+            repellat corrupti atque nemo odit veniam modi nam quae nesciunt
+            error! Tempore corporis aliquam perspiciatis quasi ab molestiae
+            dolore temporibus dicta incidunt autem aspernatur eligendi libero
+            explicabo cumque doloremque, vitae doloribus!
+          </p>
+          {/* contiendra la gallerie des screens shots du jeu lorsque nous auront les screenshots */}
+        </article>
+      </section>
+
+      <section id="5">
+        <h2>L'équipe de développement</h2>
         <div className="equipe">
           {createurs.map((createur) => (
             <Createur
@@ -24,62 +100,7 @@ function Principal(props) {
         </div>
       </section>
 
-      <section id="2">
-        <h2>2</h2>
-        <article>
-          <div className="cadreImg"></div>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            Perspiciatis, magnam a assumenda minus placeat beatae quia
-            voluptatem explicabo incidunt ipsum tempore, facilis quisquam
-            sapiente qui esse officiis fuga? Vero ducimus inventore consequuntur
-            nam hic minus repellendus saepe nostrum facilis dolores, adipisci,
-            impedit repudiandae ut. Minus eius dolore expedita cum culpa.
-          </p>
-        </article>
-      </section>
-
-      <section id="3">
-        <h2>3</h2>
-        <article>
-          <div className="cadreImg"></div>
-          <p>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Similique
-            voluptas laboriosam nemo tempore perspiciatis iste harum. Ipsa hic
-            fugiat obcaecati itaque dolore modi vero voluptatibus doloremque,
-            quidem architecto voluptas et!
-          </p>
-        </article>
-      </section>
-
-      <section id="4">
-        <h2>4</h2>
-        <article>
-          <div className="cadreImg"></div>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut tempora
-            laudantium vitae quia earum ab eaque corporis optio quidem, at
-            obcaecati officiis magnam eius saepe autem iure rerum. Culpa
-            repellat corrupti atque nemo odit veniam modi nam quae nesciunt
-            error! Tempore corporis aliquam perspiciatis quasi ab molestiae
-            dolore temporibus dicta incidunt autem aspernatur eligendi libero
-            explicabo cumque doloremque, vitae doloribus!
-          </p>
-        </article>
-      </section>
-
-      <section id="5">
-        <h2>5</h2>
-        <article>
-          <div classNames="cadreImg"></div>
-          <p>
-            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas
-            deleniti saepe iure optio illum nobis suscipit assumenda earum
-            dignissimos accusamus, voluptates, dolorem tempora eaque ex vel modi
-            id. Placeat, beatae.
-          </p>
-        </article>
-      </section>
+      {/* faire commentaire, ajouter commentaire et Plébiscite de la communauté */}
     </main>
   );
 }
