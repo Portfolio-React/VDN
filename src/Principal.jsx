@@ -67,17 +67,36 @@ function Principal(props) {
       <section id="4">
         <h2>Gallerie</h2>
         <article>
-          <div className="cadreImg"></div>
-          <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut tempora
-            laudantium vitae quia earum ab eaque corporis optio quidem, at
-            obcaecati officiis magnam eius saepe autem iure rerum. Culpa
-            repellat corrupti atque nemo odit veniam modi nam quae nesciunt
-            error! Tempore corporis aliquam perspiciatis quasi ab molestiae
-            dolore temporibus dicta incidunt autem aspernatur eligendi libero
-            explicabo cumque doloremque, vitae doloribus!
-          </p>
-          {/* contiendra la gallerie des screens shots du jeu lorsque nous auront les screenshots */}
+          <div className="gallerie">
+            {/* contiendra la gallerie des screens shots du jeu lorsque nous auront les screenshots */}
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+            <div className="item">
+              <div className="temporaire">Image à venir</div>
+            </div>
+          </div>
         </article>
       </section>
 

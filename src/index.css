@@ -57,7 +57,12 @@ h1 {
   margin-bottom: 0.5rem;
 }
 
-button {
+h2 {
+  font-family: var(--font-sous-titre);
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+p button {
   color: var(--clr-12);
   border: none;
   background-color: rgba(0, 255, 255, 0);
@@ -81,30 +86,22 @@ section {
 article {
   background-color: var(--glaucous);
 }
-
-#epipelagique {
-  background-color: var(--frozen-water);
-  color: var(--vintage-grape);
+.gallerie {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
 }
 
-#mesopelagique {
-  background-color: var(--pearl-aqua);
-  color: var(--vintage-grape);
+.item {
+  display: flex;
+  align-items: center;
+  background-color: #66aa7a;
+  aspect-ratio: auto 1920 / 1080;
+  font-family: var(--font-sous-titre);
 }
 
-#bathypelagique {
-  background-color: var(--glaucous);
-  color: var(--lavender-mist);
-}
-
-#abyssopelagique {
-  background-color: var(--vintage-grape);
-  color: var(--lavender-mist);
-}
-
-#hadopelagique {
-  background-color: var(--lobster-pink);
-  color: white;
+.temporaire {
+  width: 400px;
 }
 
 footer {
@@ -153,6 +150,12 @@ footer {
 
   .equipe {
     display: flex;
+  }
+
+  .gallerie {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
   }
 }
 /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */
