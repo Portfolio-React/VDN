@@ -1,19 +1,27 @@
 import "./Principal.css";
+import Createur from "./Createur";
+import createurs from "../data/createurs.json";
 
 function Principal(props) {
   return (
     <main className="Principal">
       <section id="1">
-        <h2>1</h2>
-        <article>
-          <div className="cadreImg"></div>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nobis
-            cupiditate dolorem maxime unde aliquam id aliquid necessitatibus
-            pariatur nihil architecto. Repudiandae aliquid amet consectetur odio
-            voluptatum ab voluptas dolore architecto.
-          </p>
-        </article>
+        <h2>Qui sont les développeurs</h2>
+        <div className="equipe">
+          {createurs.map((createur) => (
+            <Createur
+              key={createur.id}
+              id={createur.id}
+              nom={createur.nom}
+              pronom={createur.pronom}
+              role1={createur.role1}
+              role2={createur.role2}
+              interet={createur.interet}
+              site={createur.site}
+              {...props}
+            />
+          ))}
+        </div>
       </section>
 
       <section id="2">

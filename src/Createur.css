@@ -1,0 +1,62 @@
+.Createur {
+  background-color: var(--clr-2);
+  position: relative;
+  width: max-content;
+  min-width: 200px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; */
+}
+
+.nom {
+  background: linear-gradient(
+    to bottom,
+    rgba(4, 25, 25, 1) 1%,
+    rgba(4, 26, 26, 1) 4%,
+    rgba(10, 64, 62, 0.7) 99%,
+    rgba(10, 64, 62, 0.7) 100%
+  );
+  padding: 7%;
+  font-family: var(--font-sous-titre);
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+}
+
+.image img {
+  width: 100%;
+}
+
+.span {
+  padding: 5%;
+}
+
+.info-createur {
+  font-size: 0.8rem;
+  padding: 5%;
+  font-family: var(--font-lien);
+  text-wrap: nowrap;
+  display: flex;
+  justify-content: flex-end;
+  gap: 2%;
+  flex-direction: column;
+  position: absolute;
+  background-color: var(--clr-3);
+  bottom: 0;
+  left: 0;
+
+  --p: 70px; /* control the shape (can be percentage) */
+  height: 30%;
+  width: 100%;
+  aspect-ratio: 1;
+  clip-path: polygon(0 var(--p), 100% 0, 100% 100%, 0 100%);
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 64, 62, 0.57) 0%,
+    rgba(10, 64, 62, 0.57) 1%,
+    rgba(4, 26, 26, 1) 96%,
+    rgba(4, 25, 25, 1) 99%
+  );
+}

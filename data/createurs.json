@@ -1,0 +1,53 @@
+[
+  {
+    "id": "Jo",
+    "nom": "Joshua Ouellette",
+    "pronom": "Il / He / Him",
+    "role1": "Chargé de projet",
+    "role2": "Responsable des effets visuels",
+    "interet": "à completer",
+    "site": "à completer"
+  },
+  {
+    "id": "Ef",
+    "nom": "Edouard Lionnel Frelin",
+    "pronom": "Il / He / Him",
+    "role1": "Directeur artistique",
+    "role2": "Responsable de la création médiatique",
+    "interet": "à completer",
+    "site": "à completer"
+  },
+  {
+    "id": "Nk",
+    "nom": "Nycolas Kho",
+    "pronom": "Il / He / Him",
+    "role1": "Directeur d'intégration et design de niveau",
+    "role2": "Responsable UX - UI",
+    "interet": "à completer",
+    "site": "à completer"
+  },
+  {
+    "id": "Se",
+    "nom": "Skyler Dominik England",
+    "pronom": "Il / He / Him",
+    "role1": "Directeur artistique",
+    "role2": "Concepteur sonore",
+    "interet": "à completer",
+    "site": "à completer"
+  },
+  {
+    "id": "Tg",
+    "nom": "Thomas Guenette",
+    "pronom": "Il / He / Him",
+    "role1": "Directeur technique",
+    "role2": "Responsable du versionnage et de l'archivage sur GitHub",
+    "interet": "à completer",
+    "site": "à completer"
+  },
+  {
+    "id": "No",
+    "nom": "Noah Moreau Gomez-Urda",
+    "pronom": "Il / He / Him",
+    "role1": "Concepteur médiatique"
+  }
+]
