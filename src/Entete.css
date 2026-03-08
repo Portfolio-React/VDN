@@ -1,0 +1,6 @@
+header {
+  padding: 2rem;
+  background-color: var(--clr-10);
+  text-align: center;
+  color: var(--clr-6);
+}

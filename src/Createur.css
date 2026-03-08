@@ -10,6 +10,11 @@
 }
 
 .nom {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  padding: 7%;
   background: linear-gradient(
     to bottom,
     rgba(4, 25, 25, 1) 1%,
@@ -17,12 +22,7 @@
     rgba(10, 64, 62, 0.7) 99%,
     rgba(10, 64, 62, 0.7) 100%
   );
-  padding: 7%;
   font-family: var(--font-sous-titre);
-  position: absolute;
-  width: 100%;
-  top: 0;
-  left: 0;
 }
 
 .image img {
@@ -34,24 +34,16 @@
 }
 
 .info-createur {
-  font-size: 0.8rem;
-  padding: 5%;
-  font-family: var(--font-lien);
-  text-wrap: nowrap;
   display: flex;
-  justify-content: flex-end;
-  gap: 2%;
   flex-direction: column;
+  justify-content: flex-end;
   position: absolute;
-  background-color: var(--clr-3);
-  bottom: 0;
   left: 0;
-
-  --p: 70px; /* control the shape (can be percentage) */
-  height: 30%;
+  bottom: 0;
   width: 100%;
-  aspect-ratio: 1;
-  clip-path: polygon(0 var(--p), 100% 0, 100% 100%, 0 100%);
+  height: 30%;
+  padding: 5%;
+  background-color: var(--clr-3);
   background: linear-gradient(
     to bottom,
     rgba(10, 64, 62, 0.57) 0%,
@@ -59,4 +51,11 @@
     rgba(4, 26, 26, 1) 96%,
     rgba(4, 25, 25, 1) 99%
   );
+  font-family: var(--font-lien);
+  font-size: 0.8rem;
+  text-wrap: nowrap;
+  gap: 2%;
+  --p: 70px;
+  aspect-ratio: 1;
+  clip-path: polygon(0 var(--p), 100% 0, 100% 100%, 0 100%);
 }

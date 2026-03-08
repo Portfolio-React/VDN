@@ -1,6 +1,6 @@
 /*----------------------------------------------------------
-TP1: Les profondeurs marines
-Date: Site promo La voie du Nexus.
+TP1: Site promo La voie du Nexus.
+Date: 27 Mars 2026
 Étudiant: Skyler-Dominik England
 ------------------------------------------------------------ */
 
@@ -38,35 +38,33 @@ Date: Site promo La voie du Nexus.
 /*                      Styles globale                       */
 /* --------------------------------------------------------- */
 body {
+  margin: 0 5%;
   background-color: var(--clr-1);
+  font-family: var(--font-paragraphe);
   color: var(--clr-6);
   line-height: 1.6;
-  font-family: var(--font-paragraphe);
-  margin: 0 5%;
-}
-
-header {
-  background-color: var(--clr-10);
-  color: var(--clr-6);
-  padding: 2rem;
-  text-align: center;
 }
 
 h1 {
+  margin-bottom: 0.5rem;
   font-family: var(--font-titre);
   font-size: 2rem;
-  margin-bottom: 0.5rem;
 }
 
 h2 {
+  margin-bottom: 0.5rem;
   font-family: var(--font-sous-titre);
   font-size: 2rem;
-  margin-bottom: 0.5rem;
 }
-p button {
-  color: var(--clr-12);
+
+button p {
   border: none;
   background-color: rgba(0, 255, 255, 0);
+  color: var(--clr-12);
+}
+
+img {
+  width: 100%;
 }
 
 .sous-titre {
@@ -75,12 +73,11 @@ p button {
 }
 
 section {
-  min-height: 100vh;
-  padding: 4rem 2rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  width: 90vw;
   text-align: center;
 }
 
@@ -88,51 +85,15 @@ article {
   background-color: var(--glaucous);
 }
 
-.synopsis {
-  display: grid;
-  grid-template-columns: 1fr;
-}
-
-.gallerie {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 10px;
-}
-
-.item {
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  background-color: #66aa7a;
-  aspect-ratio: auto 1920 / 1080;
-  font-family: var(--font-sous-titre);
-}
-
-.temporaire {
-  width: 400px;
-}
-
-.equipe {
-  margin: 5rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-}
-
-footer {
-  background-color: var(--glaucous);
-  color: var(--lavender-mist);
-  text-align: center;
-  padding: 2rem;
-}
 /* ------------------- FIN STYLES GLOBAL ----------------- */
 
 /* --------------------------------------------------------- */
 /*                          Images                           */
 /* --------------------------------------------------------- */
 .cadreImg {
-  background-color: var(--glaucous);
   width: 250px;
   height: 250px;
+  background-color: var(--glaucous);
 }
 /* ---------------------- FIN IMAGES ----------------------- */
 
@@ -145,39 +106,5 @@ footer {
 /* --------------------------------------------------------- */
 /*                  DESKTOP 1200px et plus                   */
 /* --------------------------------------------------------- */
-@media (min-width: 1200px) {
-  .burger {
-    display: none;
-  }
-
-  .nav-liens {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    gap: 1rem;
-    background: none;
-  }
-
-  .nav-lienss li {
-    padding: 0;
-  }
-
-  .equipe {
-    width: 93%;
-    display: flex;
-    overflow-x: auto;
-    gap: 1rem;
-    scroll-behavior: smooth;
-    cursor: grab;
-    scrollbar-width: none;
-  }
-
-  .gallerie {
-    grid-template-columns: 1fr 1fr 1fr;
-  }
-
-  .synopsis {
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-  }
-} /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */
+/* @media (min-width: 1200px) {}  */
+/* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */

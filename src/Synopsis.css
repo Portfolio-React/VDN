@@ -1,0 +1,29 @@
+.item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0 auto;
+  background-color: var(--clr-5);
+  font-family: var(--font-sous-titre);
+  aspect-ratio: auto 16 / 9;
+}
+.Synopsis {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: center;
+  text-align: justify;
+  gap: 1rem;
+}
+
+.Synopsis p {
+  padding: 0 1rem;
+}
+/* --------------------------------------------------------- */
+/*                  DESKTOP 1200px et plus                   */
+/* --------------------------------------------------------- */
+@media (min-width: 1200px) {
+  .Synopsis {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+} /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */
