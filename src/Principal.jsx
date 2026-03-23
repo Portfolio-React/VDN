@@ -1,9 +1,27 @@
 import "./Principal.css";
+import { createTheme } from "@mui/material/styles";
 import Synopsis from "./Synopsis";
 import Hero from "./Hero";
 import Gallerie from "./Gallerie";
 import Equipe from "./Equipe";
 import Commentaires from "./Commentaires";
+
+const theme = createTheme({
+  palette: {
+    clr1: "#050f0c",
+    clr2: "#0c231b",
+    clr3: "#143d2e",
+    clr4: "#2d5f47",
+    clr5: "#66aa7a",
+    clr6: "#c9e7cf",
+    clr7: "#041919",
+    clr8: "#092b2a",
+    clr9: "#0a403e",
+    clr10: "#166b64",
+    clr11: "#269481",
+    clr12: "#6cd9c5",
+  },
+});
 
 function Principal(props) {
   return (

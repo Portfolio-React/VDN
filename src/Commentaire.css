@@ -1,0 +1,25 @@
+.Commentaire {
+  display: flex;
+  flex-direction: column;
+  text-align: justify;
+  text-wrap: wrap;
+  border: var(--clr-6) 1px solid;
+  margin: 1rem;
+  padding: 1rem 0.8rem;
+  border-radius: 15px;
+}
+
+div.ListeCommentaires > article {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+div.ListeCommentaires > article > div {
+  display: flex;
+  flex-direction: column;
+}
+
+div.ListeCommentaires > article > button {
+  width: 1rem;
+  color: var(--clr-6);
+}
