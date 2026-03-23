@@ -3,6 +3,7 @@ import Synopsis from "./Synopsis";
 import Hero from "./Hero";
 import Gallerie from "./Gallerie";
 import Equipe from "./Equipe";
+import Commentaires from "./Commentaires";
 
 function Principal(props) {
   return (
@@ -33,6 +34,9 @@ function Principal(props) {
       <section id="5">
         <h2>L'équipe de développement</h2>
         <Equipe />
+      </section>
+      <section id="6">
+        <Commentaires />
       </section>
       {/* faire commentaire, ajouter commentaire et Plébiscite de la communauté */}
     </main>

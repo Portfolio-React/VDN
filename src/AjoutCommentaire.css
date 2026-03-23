@@ -1,0 +1,71 @@
+.AjoutCommentaire {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--clr-8);
+}
+
+.MuiTextField-root {
+  width: 45ch;
+}
+
+form {
+  margin: 1rem 0rem;
+  background-color: var(--clr-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+#outlined-required,
+#outlined-multiline-static {
+  color: var(--clr-6);
+  font-family: var(--font-paragraphe);
+}
+
+.AjoutCommentaire label {
+  font-family: var(--font-sous-titre);
+  color: var(--clr-6);
+}
+
+.btn-soumettre {
+  color: var(--clr-6);
+  font-size: 0.7rem;
+  font-family: var(--font-liens);
+  height: 2.5rem;
+  width: max-content;
+  background: radial-gradient(
+    circle,
+    rgba(10, 64, 62, 1) 0%,
+    rgba(9, 43, 42, 1) 100%
+  );
+  /* border: outset 0.5px var(--clr-6); */
+  /* box-shadow: 0px 0px 13px 0.5px var(--clr-9); */
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-soumettre:hover {
+  color: var(--clr-6);
+  /* border: outset 0.5px var(--clr-1); */
+  box-shadow: 0px 0px 8px 1px var(--clr-12);
+  transform: scale(1.1);
+}
+
+.btn-soumettre:active {
+  transform: scale(0.99);
+  box-shadow: 0px 0px 10px 1px var(--clr-12);
+  color: var(--clr-12);
+}
+
+/* --------------------------------------------------------- */
+/*                  DESKTOP 1200px et plus                   */
+/* --------------------------------------------------------- */
+@media (min-width: 1200px) {
+  .MuiTextField-root {
+    width: 75ch;
+  }
+  form {
+    margin: 1rem;
+  }
+} /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */
