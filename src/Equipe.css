@@ -9,7 +9,7 @@
 /* --------------------------------------------------------- */
 @media (min-width: 1200px) {
   .Equipe {
-    width: 90vw;
+    /* width: 90vw; */
     display: flex;
     overflow-x: auto;
     gap: 1rem;

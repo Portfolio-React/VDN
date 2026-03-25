@@ -17,7 +17,7 @@ function Commentaires(props) {
     <div className="Commentaires">
       <ListeCommentaires
         commentaires={commentaires}
-        setCommentaire={setCommentaires}
+        setCommentaires={setCommentaires}
       />
       <AjoutCommentaire
         commentaires={commentaires}
