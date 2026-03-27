@@ -15,11 +15,11 @@ function Commentaires(props) {
   );
   return (
     <div className="Commentaires">
-      <ListeCommentaires
+      <AjoutCommentaire
         commentaires={commentaires}
         setCommentaires={setCommentaires}
       />
-      <AjoutCommentaire
+      <ListeCommentaires
         commentaires={commentaires}
         setCommentaires={setCommentaires}
       />

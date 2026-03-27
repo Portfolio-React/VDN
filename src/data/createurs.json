@@ -1,0 +1,38 @@
+[
+  {
+    "id": "Jo",
+    "nom": "Joshua Ouellette",
+    "role1": "Chargé de projet",
+    "role2": "Responsable VFX"
+  },
+  {
+    "id": "Ef",
+    "nom": "Edouard L. Frelin",
+    "role1": "Directeur artistique",
+    "role2": "Responsable UX - UI"
+  },
+  {
+    "id": "Nk",
+    "nom": "Nycolas Kho",
+    "role1": "Lead intégration lvl",
+    "role2": "Concepteur médiatique"
+  },
+  {
+    "id": "Se",
+    "nom": "Skyler D England",
+    "role1": "Directeur artistique",
+    "role2": "Concepteur sonore"
+  },
+  {
+    "id": "Tg",
+    "nom": "Thomas Guenette",
+    "role1": "Directeur technique",
+    "role2": "Gestion GitHub"
+  },
+  {
+    "id": "No",
+    "nom": "Noah M. Gomez-U.",
+    "role1": "Membre extra",
+    "role2": "Concepteur médiatique"
+  }
+]

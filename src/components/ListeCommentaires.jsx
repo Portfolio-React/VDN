@@ -13,7 +13,6 @@ function ListeCommentaires({ commentaires, setCommentaires }) {
   return (
     <div className="ListeCommentaires">
       <h2>Commentaires</h2>
-
       {commentaires.map((commentaire) => (
         <Commentaire
           key={commentaire.id}

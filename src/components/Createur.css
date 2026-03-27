@@ -1,12 +1,8 @@
 .Createur {
   background-color: var(--clr-2);
   position: relative;
-  width: max-content;
-  min-width: 200px;
-  max-width: 300px;
-  display: flex;
-  flex-direction: column;
-  /* box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px; */
+  min-width: 100px;
+  max-width: 250px;
 }
 
 .nom {
@@ -14,7 +10,7 @@
   left: 0;
   top: 0;
   width: 100%;
-  padding: 7%;
+  padding: 20px;
   background: linear-gradient(
     to bottom,
     rgba(4, 25, 25, 1) 1%,
@@ -27,22 +23,18 @@
 
 .image img {
   width: 100%;
-}
-
-.span {
-  padding: 5%;
+  height: auto;
 }
 
 .info-createur {
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
   position: absolute;
   left: 0;
   bottom: 0;
   width: 100%;
   height: 30%;
-  padding: 5%;
   background-color: var(--clr-3);
   background: linear-gradient(
     to bottom,
@@ -55,7 +47,20 @@
   font-size: 0.8rem;
   text-wrap: nowrap;
   gap: 2%;
-  --p: 70px;
+  --p: 20px;
   aspect-ratio: 1;
   clip-path: polygon(0 var(--p), 100% 0, 100% 100%, 0 100%);
 }
+
+.info-createur span {
+  padding-top: 10%;
+}
+
+/* --------------------------------------------------------- */
+/*                  DESKTOP 1200px et plus                   */
+/* --------------------------------------------------------- */
+@media (min-width: 1200px) {
+  /* .Createur {
+
+  } */
+} /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */

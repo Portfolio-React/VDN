@@ -1,11 +1,12 @@
+import { useState } from "react";
 import "./Appli.css";
-import { useEffect, useState } from "react";
-import Entete from "./Entete";
-import Principal from "./Principal";
-import Pied2Page from "./Pied2Page";
-import BoutonDefilerHaut from "./BoutonDefilerHaut";
+import Principal from "./components/Principal";
+import Entete from "./components/Entete";
+import Pied2Page from "./components/Pied2Page";
+import BoutonDefilerHaut from "./components/BoutonDefilerHaut";
 
 function Appli() {
+  // Fonction ici
   return (
     <div className="Appli">
       <Entete />

@@ -1,19 +1,15 @@
-.Gallerie {
-  display: grid;
-  grid-template-columns: 1fr;
-  width: 100%;
-  gap: 10px;
-}
-
-.temporaire {
-  width: 100%;
-  text-align: center;
+.Commentaires {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 90%;
 }
 /* --------------------------------------------------------- */
 /*                  DESKTOP 1200px et plus                   */
 /* --------------------------------------------------------- */
 @media (min-width: 1200px) {
-  .Gallerie {
-    grid-template-columns: 1fr 1fr 1fr;
+  .Commentaires {
+    flex-direction: row;
+    width: 100%;
   }
 } /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */

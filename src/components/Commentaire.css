@@ -3,10 +3,10 @@
   flex-direction: column;
   text-align: justify;
   text-wrap: wrap;
-  border: var(--clr-6) 1px solid;
-  margin: 1rem;
+  margin: 1.5rem 1rem;
   padding: 1rem 0.8rem;
   border-radius: 15px;
+  background-color: var(--clr-8);
 }
 
 div.ListeCommentaires > article {

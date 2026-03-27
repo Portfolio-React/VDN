@@ -10,11 +10,8 @@ function Equipe(props) {
           key={createur.id}
           id={createur.id}
           nom={createur.nom}
-          pronom={createur.pronom}
           role1={createur.role1}
           role2={createur.role2}
-          interet={createur.interet}
-          site={createur.site}
           {...props}
         />
       ))}

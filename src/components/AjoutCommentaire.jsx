@@ -35,7 +35,6 @@ function AjoutCommentaire({ commentaires, setCommentaires }) {
   return (
     <div className="AjoutCommentaire">
       <h2>Donnez nous votre avis</h2>
-
       <Box
         component="form"
         noValidate
@@ -62,9 +61,13 @@ function AjoutCommentaire({ commentaires, setCommentaires }) {
             onChange={(evt) => setChampTexte(evt.target.value)}
           />
         </div>
-
-        <Button className="btn-soumettre" variant="outlined" type="submit">
-          PARTAGER MON AVIS
+        <Button
+          className="btn-soumettre"
+          color="primary-color"
+          variant="contained"
+          type="submit"
+        >
+          PARTAGER
         </Button>
       </Box>
     </div>
