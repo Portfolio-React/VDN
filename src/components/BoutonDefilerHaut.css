@@ -1,6 +1,17 @@
-.boutonDefilerHaut {
+/* .boutonDefilerHaut {
   position: fixed;
   bottom: 5%;
   right: 5%;
   font-size: 1.7rem;
+} */
+
+.BoutonDefilerHaut {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.IconButton .ArrowUpwardRoundedIcon {
+  background: var(--clr-6);
 }

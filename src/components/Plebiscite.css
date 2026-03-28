@@ -1,0 +1,29 @@
+.Plebiscite {
+  background-color: var(--clr-7);
+  margin: 1rem auto;
+  padding: 1rem 1rem;
+  width: 90%;
+}
+
+.Plebiscite Button {
+  flex-direction: row;
+  justify-self: center;
+  display: flex;
+  gap: 5px;
+  background: var(--clr-7);
+  background: radial-gradient(
+    circle,
+    rgba(10, 64, 62, 1) 0%,
+    rgba(9, 43, 42, 1) 100%
+  );
+  color: var(--clr-6);
+}
+
+/* --------------------------------------------------------- */
+/*                  DESKTOP 1200px et plus                   */
+/* --------------------------------------------------------- */
+@media (min-width: 1200px) {
+  .Plebiscite {
+    width: 100%;
+  }
+} /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */

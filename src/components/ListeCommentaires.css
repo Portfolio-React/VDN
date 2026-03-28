@@ -1,4 +1,12 @@
 .ListeCommentaires {
   background-color: var(--clr-7);
   width: 100%;
+  height: auto;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+  overflow-y: scroll;
+}
+
+.ListeCommentaires::-webkit-scrollbar {
+  display: none;
 }

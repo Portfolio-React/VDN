@@ -1,3 +1,7 @@
+/* --------------------------------------------------------- */
+/*                   MOBILE 576px et plus                    */
+/* --------------------------------------------------------- */
+
 .AjoutCommentaire {
   display: flex;
   flex-direction: column;
@@ -5,7 +9,7 @@
 }
 
 .MuiTextField-root {
-  width: 45ch;
+  width: 75vw;
   background-color: var(--clr-8);
 }
 
@@ -63,16 +67,30 @@ form {
   );
   box-shadow: 0px 0px 13px 0.5px var(--clr-12);
   color: var(--clr-12);
+} /* ---------------- REQUÊTE MÉDIA MOBILE --------------- */
+/* --------------------------------------------------------- */
+/*                  TABLETTE 768px et plus                   */
+/* --------------------------------------------------------- */
+@media (min-width: 768px) {
+  .MuiTextField-root {
+    width: 80vw;
+  }
 }
+/* ---------------- REQUÊTE MÉDIA TABLETTE --------------- */
 
 /* --------------------------------------------------------- */
 /*                  DESKTOP 1200px et plus                   */
 /* --------------------------------------------------------- */
 @media (min-width: 1200px) {
   .MuiTextField-root {
-    width: 75ch;
+    width: 40vw;
   }
+
+  .AjoutCommentaire {
+    height: 100%;
+  }
+
   form {
-    margin: 1rem;
+    margin: 3rem 1rem;
   }
 } /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */

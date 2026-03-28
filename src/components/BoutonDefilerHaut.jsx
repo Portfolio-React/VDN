@@ -1,4 +1,6 @@
 import "./BoutonDefilerHaut.css";
+import ArrowUpwardRoundedIcon from "@mui/icons-material/ArrowUpwardRounded";
+import IconButton from "@mui/material/IconButton";
 
 function BoutonDefilerHaut(props) {
   const defilerHaut = () => {
@@ -10,9 +12,14 @@ function BoutonDefilerHaut(props) {
 
   return (
     <div className="BoutonDefilerHaut">
-      <button className="boutonDefilerHaut" onClick={defilerHaut}>
-        <i className="fa-solid fa-arrow-up"></i>
-      </button>
+      <IconButton
+        className="boutonDefilerHaut"
+        onClick={defilerHaut}
+        size="large"
+        color="inherit" // important si tu veux utiliser ta couleur CSS
+      >
+        <ArrowUpwardRoundedIcon fontSize="large" />
+      </IconButton>
     </div>
   );
 }

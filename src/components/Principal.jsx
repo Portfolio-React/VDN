@@ -4,6 +4,7 @@ import Synopsis from "./Synopsis";
 import Gallerie from "./Gallerie";
 import Equipe from "./Equipe";
 import Commentaires from "./Commentaires";
+import Plebiscite from "./Plebiscite";
 
 function Principal(props) {
   // Fonction ici
@@ -28,9 +29,10 @@ function Principal(props) {
         <h2>Vos retours</h2>
         <Commentaires />
       </section>
-      <section id="plebiscite" className="plebiscite">
+      <section id="plebiscite" className="Plebiscite">
         <h2>Encouragez le développement du projet</h2>
         <p>Cliquez pour montrer votre intérêt pour le jeu.</p>
+        <Plebiscite />
       </section>
     </main>
   );
