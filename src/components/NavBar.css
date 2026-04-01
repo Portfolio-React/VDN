@@ -27,20 +27,13 @@
 }
 
 .nav-liens a {
-  color: white;
   text-decoration: none;
+  color: white;
 }
 
 .nav-liens.active {
   display: flex;
-}
-
-/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
-/* ------------------------------------------------------- */
-/*                 TABLETTE 768px et plus                  */
-/* ------------------------------------------------------- */
-@media (min-width: 768px) {
-} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+} /* -------------------- FIN MOBILE --------------------- */
 
 /* ------------------------------------------------------- */
 /*                 DESKTOP 1200px et plus                  */
@@ -72,6 +65,6 @@
 
   .NavBar a:hover {
     color: var(--clr-6);
-    transform: scale(1.2); /* petit zoom */
+    transform: scale(1.2);
   }
 } /* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */

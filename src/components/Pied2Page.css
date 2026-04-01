@@ -5,6 +5,8 @@ footer {
   width: 90%;
   margin: 0.5rem auto;
   padding: 2rem;
+  border: outset 3px var(--clr-9);
+  border-radius: 20px;
   background: #0a403e;
   background: radial-gradient(
     circle,
@@ -13,16 +15,7 @@ footer {
   );
   text-align: center;
   color: var(--lavender-mist);
-  border-radius: 20px;
-  border: outset 3px var(--clr-9);
-}
-/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
-
-/* ------------------------------------------------------- */
-/*                 TABLETTE 768px et plus                  */
-/* ------------------------------------------------------- */
-@media (min-width: 768px) {
-} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+} /* -------------------- FIN MOBILE --------------------- */
 
 /* ------------------------------------------------------- */
 /*                 DESKTOP 1200px et plus                  */

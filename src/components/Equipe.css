@@ -1,11 +1,14 @@
+/* ------------------------------------------------------- */
+/*                  MOBILE 576px et plus                   */
+/* ------------------------------------------------------- */
 .Equipe {
   display: flex;
+  width: 80%;
+  padding: 2rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch;
-  padding: 2rem;
   gap: 1rem;
-  width: 80%;
 }
 
 .Equipe::-webkit-scrollbar {
@@ -13,9 +16,10 @@
 }
 
 .Createur {
-  scroll-snap-align: start;
   flex: 0 0 auto;
-}
+  scroll-snap-align: start;
+} /* --------------------- FIN MOBILE ---------------------- */
+
 /* --------------------------------------------------------- */
 /*                  TABLETTE 768px et plus                   */
 /* --------------------------------------------------------- */
@@ -28,6 +32,7 @@
   }
 }
 /* ---------------- REQUÊTE MÉDIA TABLETTE --------------- */
+
 /* --------------------------------------------------------- */
 /*                  DESKTOP 1200px et plus                   */
 /* --------------------------------------------------------- */

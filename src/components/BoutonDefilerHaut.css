@@ -3,24 +3,11 @@
 /* ------------------------------------------------------- */
 .BoutonDefilerHaut {
   position: fixed;
-  bottom: 20px;
   right: 20px;
+  bottom: 20px;
   z-index: 1000;
 }
 
 .IconButton .ArrowUpwardRoundedIcon {
   background: var(--clr-6);
-}
-/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
-
-/* ------------------------------------------------------- */
-/*                 TABLETTE 768px et plus                  */
-/* ------------------------------------------------------- */
-@media (min-width: 768px) {
-} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
-
-/* ------------------------------------------------------- */
-/*                 DESKTOP 1200px et plus                  */
-/* ------------------------------------------------------- */
-@media (min-width: 1200px) {
-} /* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */
+} /* -------------------- FIN MOBILE --------------------- */

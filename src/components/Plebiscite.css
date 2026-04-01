@@ -2,17 +2,16 @@
 /*                  MOBILE 576px et plus                   */
 /* ------------------------------------------------------- */
 .Plebiscite {
-  background-color: var(--clr-7);
+  width: 90%;
   margin: 1rem auto;
   padding: 1rem 1rem;
-  width: 90%;
+  background-color: var(--clr-7);
 }
 
 .Plebiscite Button {
+  display: flex;
   flex-direction: row;
   justify-self: center;
-  display: flex;
-  gap: 5px;
   background: var(--clr-7);
   background: radial-gradient(
     circle,
@@ -20,15 +19,8 @@
     rgba(9, 43, 42, 1) 100%
   );
   color: var(--clr-6);
-}
-
-/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
-
-/* ------------------------------------------------------- */
-/*                 TABLETTE 768px et plus                  */
-/* ------------------------------------------------------- */
-@media (min-width: 768px) {
-} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+  gap: 5px;
+} /* -------------------- FIN MOBILE --------------------- */
 
 /* ------------------------------------------------------- */
 /*                 DESKTOP 1200px et plus                  */

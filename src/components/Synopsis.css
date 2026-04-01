@@ -20,14 +20,7 @@
   background-color: var(--clr-5);
   font-family: var(--font-sous-titre);
   aspect-ratio: auto 16 / 9;
-}
-/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
-
-/* ------------------------------------------------------- */
-/*                 TABLETTE 768px et plus                  */
-/* ------------------------------------------------------- */
-@media (min-width: 768px) {
-} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+} /* -------------------- FIN MOBILE --------------------- */
 
 /* ------------------------------------------------------- */
 /*                 DESKTOP 1200px et plus                  */
