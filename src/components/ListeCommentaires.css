@@ -1,7 +1,11 @@
+/* ------------------------------------------------------- */
+/*                  MOBILE 576px et plus                   */
+/* ------------------------------------------------------- */
 .ListeCommentaires {
-  background-color: var(--clr-7);
   width: 100%;
   height: auto;
+  border-radius: 1rem;
+  background-color: var(--clr-7);
   scroll-snap-type: y mandatory;
   scroll-behavior: smooth;
   overflow-y: scroll;
@@ -10,3 +14,26 @@
 .ListeCommentaires::-webkit-scrollbar {
   display: none;
 }
+
+.ListeCommentaires div {
+  display: flex;
+  justify-content: center;
+}
+
+.ListeCommentaires div .Bouton {
+  padding: 0 1rem;
+}
+
+/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
+
+/* ------------------------------------------------------- */
+/*                 TABLETTE 768px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 768px) {
+} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+
+/* ------------------------------------------------------- */
+/*                 DESKTOP 1200px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 1200px) {
+} /* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */

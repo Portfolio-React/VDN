@@ -1,6 +1,34 @@
+/* ------------------------------------------------------- */
+/*                  MOBILE 576px et plus                   */
+/* ------------------------------------------------------- */
 footer {
+  width: 90%;
+  margin: 0.5rem auto;
   padding: 2rem;
-  background-color: var(--glaucous);
+  background: #0a403e;
+  background: radial-gradient(
+    circle,
+    rgba(10, 64, 62, 1) 0%,
+    rgba(9, 43, 42, 1) 100%
+  );
   text-align: center;
   color: var(--lavender-mist);
+  border-radius: 20px;
+  border: outset 3px var(--clr-9);
 }
+/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
+
+/* ------------------------------------------------------- */
+/*                 TABLETTE 768px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 768px) {
+} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+
+/* ------------------------------------------------------- */
+/*                 DESKTOP 1200px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 1200px) {
+  footer {
+    width: 98%;
+  }
+} /* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */

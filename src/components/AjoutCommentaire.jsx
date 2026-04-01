@@ -1,7 +1,7 @@
 import "./AjoutCommentaire.css";
 import Box from "@mui/material/Box";
 import TextField from "@mui/material/TextField";
-import Button from "@mui/material/Button";
+import Bouton from "./Bouton";
 import { useState } from "react";
 
 function AjoutCommentaire({ commentaires, setCommentaires }) {
@@ -33,7 +33,7 @@ function AjoutCommentaire({ commentaires, setCommentaires }) {
   }
 
   return (
-    <div className="AjoutCommentaire">
+    <section className="AjoutCommentaire">
       <h2>Donnez nous votre avis</h2>
       <Box
         component="form"
@@ -61,16 +61,13 @@ function AjoutCommentaire({ commentaires, setCommentaires }) {
             onChange={(evt) => setChampTexte(evt.target.value)}
           />
         </div>
-        <Button
+        <Bouton
           className="btn-soumettre"
-          color="primary-color"
-          variant="contained"
-          type="submit"
-        >
-          PARTAGER
-        </Button>
+          texte="Partager"
+          onClick={gererAjoutCommentaire}
+        />
       </Box>
-    </div>
+    </section>
   );
 }
 

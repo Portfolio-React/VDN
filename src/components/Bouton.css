@@ -1,0 +1,53 @@
+/* ------------------------------------------------------- */
+/*                  MOBILE 576px et plus                   */
+/* ------------------------------------------------------- */
+.btn {
+  width: 130px;
+  height: 45px;
+  background: #0a403e;
+  background: radial-gradient(
+    circle,
+    rgba(10, 64, 62, 1) 0%,
+    rgba(9, 43, 42, 1) 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100px;
+  color: #c9e7cf;
+  font-family: "Righteous", sans-serif;
+  border: #0a403e outset 3px;
+}
+
+.btn:hover {
+  border-style: solid;
+  border-color: #c9e7cf;
+  box-shadow: 0 0 5px 0.5px;
+}
+
+.btn:link,
+.btn:visited {
+  border-style: inset;
+  border-color: #041919;
+  box-shadow: 0 0 0px 0px;
+  color: #041919;
+  background: radial-gradient(circle, rgb(7, 47, 45) 0%, rgb(8, 38, 37) 100%);
+}
+.btn:active {
+  color: #041919;
+  background: radial-gradient(circle, rgb(7, 47, 45) 0%, rgb(8, 38, 37) 100%);
+}
+
+/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
+
+/* ------------------------------------------------------- */
+/*                 TABLETTE 768px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 768px) {
+} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+
+/* ------------------------------------------------------- */
+/*                 DESKTOP 1200px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 1200px) {
+} /* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */

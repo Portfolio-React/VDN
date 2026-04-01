@@ -1,16 +1,34 @@
 .Createur {
   background-color: var(--clr-2);
   position: relative;
-  min-width: 100px;
-  max-width: 250px;
+  width: 65%;
+  aspect-ratio: 1 /2;
+  overflow: hidden;
+  border-radius: 20px;
+  border: outset var(--clr-9) 2.5px;
+}
+
+.Createur:hover {
+  box-shadow: 0 0 10px 1px var(--clr-8);
+}
+
+.Createur img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 0px 5px;
 }
 
 .nom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   position: absolute;
   left: 0;
   top: 0;
   width: 100%;
-  padding: 20px;
+  height: 15%;
+
   background: linear-gradient(
     to bottom,
     rgba(4, 25, 25, 1) 1%,
@@ -21,41 +39,53 @@
   font-family: var(--font-sous-titre);
 }
 
-.image img {
-  width: 100%;
-  height: auto;
-}
-
 .info-createur {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: end;
   position: absolute;
   left: 0;
   bottom: 0;
   width: 100%;
   height: 30%;
+  padding: 10px;
   background-color: var(--clr-3);
   background: linear-gradient(
     to bottom,
     rgba(10, 64, 62, 0.57) 0%,
     rgba(10, 64, 62, 0.57) 1%,
-    rgba(4, 26, 26, 1) 96%,
-    rgba(4, 25, 25, 1) 99%
+    rgb(4, 26, 26) 96%,
+    rgb(4, 25, 25) 99%
   );
   font-family: var(--font-lien);
   font-size: 0.8rem;
   text-wrap: nowrap;
-  gap: 2%;
+  gap: 0.5rem;
   --p: 20px;
   aspect-ratio: 1;
   clip-path: polygon(0 var(--p), 100% 0, 100% 100%, 0 100%);
 }
-
 .info-createur span {
-  padding-top: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2%;
+  background-color: none;
+  border-radius: 10px;
+  border: 1.2px outset var(--clr-9);
+  box-shadow: 1px 1px 2px 1px var(--clr-1);
 }
 
+/* --------------------------------------------------------- */
+/*                  TABLETTE 768px et plus                   */
+/* --------------------------------------------------------- */
+@media (min-width: 768px) {
+  .Createur {
+    width: 30%;
+    border-radius: 1rem;
+  }
+}
+/* ---------------- REQUÊTE MÉDIA TABLETTE --------------- */
 /* --------------------------------------------------------- */
 /*                  DESKTOP 1200px et plus                   */
 /* --------------------------------------------------------- */

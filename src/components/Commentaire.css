@@ -1,9 +1,12 @@
+/* ------------------------------------------------------- */
+/*                  MOBILE 576px et plus                   */
+/* ------------------------------------------------------- */
 .Commentaire {
   display: flex;
   flex-direction: column;
   text-align: justify;
   text-wrap: wrap;
-  margin: 1.5rem 1rem;
+  margin: 1.5rem 1rem 0rem;
   padding: 1rem 0.8rem;
   border-radius: 15px;
   background-color: var(--clr-8);
@@ -23,3 +26,17 @@ div.ListeCommentaires > article > button {
   width: 1rem;
   color: var(--clr-6);
 }
+
+/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
+
+/* ------------------------------------------------------- */
+/*                 TABLETTE 768px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 768px) {
+} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+
+/* ------------------------------------------------------- */
+/*                 DESKTOP 1200px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 1200px) {
+} /* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */

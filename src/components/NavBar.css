@@ -1,3 +1,11 @@
+/* ------------------------------------------------------- */
+/*                  MOBILE 576px et plus                   */
+/* ------------------------------------------------------- */
+.NavBar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
 .burger {
   border: none;
   background: none;
@@ -27,9 +35,16 @@
   display: flex;
 }
 
-/* --------------------------------------------------------- */
-/*                  DESKTOP 1200px et plus                   */
-/* --------------------------------------------------------- */
+/* ----------=--- FIN REQUÊTE MÉDIA MOBILE ------=-------- */
+/* ------------------------------------------------------- */
+/*                 TABLETTE 768px et plus                  */
+/* ------------------------------------------------------- */
+@media (min-width: 768px) {
+} /* ------------ FIN REQUÊTE MÉDIA TABLETTE ------------- */
+
+/* ------------------------------------------------------- */
+/*                 DESKTOP 1200px et plus                  */
+/* ------------------------------------------------------- */
 @media (min-width: 1200px) {
   .burger {
     display: none;
@@ -43,6 +58,20 @@
   }
 
   .nav-liens li {
-    padding: 0;
+    justify-content: space-around;
   }
-} /* ---------------- REQUÊTE MÉDIA DESKTOP ---------------- */
+  .NavBar a {
+    font-family: var(--font-liens);
+    color: var(--clr-1);
+    font-weight: bold;
+    display: inline-block;
+    transition:
+      transform 0.2s ease,
+      color 0.2s ease;
+  }
+
+  .NavBar a:hover {
+    color: var(--clr-6);
+    transform: scale(1.2); /* petit zoom */
+  }
+} /* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */

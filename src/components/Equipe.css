@@ -3,8 +3,9 @@
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   -webkit-overflow-scrolling: touch;
+  padding: 2rem;
   gap: 1rem;
-  width: 90%;
+  width: 80%;
 }
 
 .Equipe::-webkit-scrollbar {
@@ -15,13 +16,24 @@
   scroll-snap-align: start;
   flex: 0 0 auto;
 }
-
+/* --------------------------------------------------------- */
+/*                  TABLETTE 768px et plus                   */
+/* --------------------------------------------------------- */
+@media (min-width: 768px) {
+  .Equipe {
+    gap: 1.8rem;
+    padding: 2rem 0;
+    height: 100%;
+    width: 90%;
+  }
+}
+/* ---------------- REQUÊTE MÉDIA TABLETTE --------------- */
 /* --------------------------------------------------------- */
 /*                  DESKTOP 1200px et plus                   */
 /* --------------------------------------------------------- */
 @media (min-width: 1200px) {
   .Equipe {
-    width: 100%;
+    width: 98%;
     gap: 1rem;
     overflow-x: visible;
     justify-content: space-around;

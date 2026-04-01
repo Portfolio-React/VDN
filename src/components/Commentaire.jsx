@@ -2,6 +2,7 @@ import "./Commentaire.css";
 import IconButton from "@mui/material/IconButton";
 import DeleteIcon from "@mui/icons-material/Delete";
 import ListeCommentaires from "./ListeCommentaires";
+import { motion, AnimatePresence } from "motion/react";
 
 function Commentaire({ id, pseudo, texte, supprimerCommentaire }) {
   // Changer format de date pour que le mois affiche en lettres
@@ -11,7 +12,16 @@ function Commentaire({ id, pseudo, texte, supprimerCommentaire }) {
     day: "2-digit",
   });
   return (
-    <article className="Commentaire">
+    <motion.article
+      className="Commentaire"
+      initial={{ opacity: 0, scale: 0.8 }}
+      animate={{ opacity: 1, scale: 1 }}
+      exit={{ opacity: 0 }}
+      transition={{
+        duration: 0.3,
+        scale: { type: "spring", bounce: 0.2 },
+      }}
+    >
       <div>
         <span>{pseudo}</span>
         <span>{date}</span>
@@ -25,7 +35,7 @@ function Commentaire({ id, pseudo, texte, supprimerCommentaire }) {
       >
         <DeleteIcon fontSize="small" />
       </IconButton>
-    </article>
+    </motion.article>
   );
 }
 
