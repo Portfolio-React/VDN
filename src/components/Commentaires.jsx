@@ -8,7 +8,6 @@ function Commentaires(props) {
     () => JSON.parse(localStorage.getItem("commentaire")) || [],
   );
 
-  // Sauvegarder les commentaires.
   useEffect(
     () => localStorage.setItem("commentaire", JSON.stringify(commentaires)),
     [commentaires],

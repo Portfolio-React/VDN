@@ -1,3 +1,9 @@
+/*
+ * Composant ListeCommentaires
+ * Affiche une liste de commentaires avec possibilité de tri par nom ou date
+ * et suppression de commentaire.
+ */
+
 import "./ListeCommentaires.css";
 import Commentaire from "./Commentaire";
 import {
@@ -6,41 +12,53 @@ import {
 } from "../code/utils";
 import Bouton from "./Bouton";
 import { useState } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { AnimatePresence } from "motion/react";
 
 function ListeCommentaires({ commentaires, setCommentaires }) {
-  // Garder une copie de l'ordre initial pour le reset
+  // On conserve la liste initiale pour pouvoir revenir à l'état original après tri.
   const [commentairesInitiaux] = useState([...commentaires]);
 
-  // États pour le toggle des tris
-  const [triNom, setTriNom] = useState("original"); // original / asc / desc
-  const [triDate, setTriDate] = useState("original"); // original / recents / anciens
+  // États pour le toggle des tris.
+  const [triNom, setTriNom] = useState("original"); // original / asc / desc.
+  const [triDate, setTriDate] = useState("original"); // original / recents / anciens.
 
+  /*
+   * Supprime un commentaire par son ID.
+   */
   function supprimerCommentaire(id) {
     setCommentaires((commentairesActuelles) =>
       commentairesActuelles.filter((commentaire) => commentaire.id !== id),
     );
   }
 
-  // Toggle tri par nom
+  /*
+   * Toggle du tri par nom.
+   * - original -> A → Z
+   * - asc -> Z → A
+   * - desc -> retour à l'original
+   */
   function toggleTriNom() {
     let nouvelOrdre;
     if (triNom === "original") {
       nouvelOrdre = "asc";
-      setCommentaires(trierCommentairesAlphabetique(commentaires, "asc"));
+      setCommentaires(trierCommentairesAlphabetique(commentaires));
     } else if (triNom === "asc") {
       nouvelOrdre = "desc";
-      setCommentaires(trierCommentairesAlphabetique(commentaires, "desc"));
+      setCommentaires(trierCommentairesAlphabetique(commentaires).reverse());
     } else {
       nouvelOrdre = "original";
       setCommentaires([...commentairesInitiaux]);
     }
     setTriNom(nouvelOrdre);
-    // Réinitialiser le tri par date
-    setTriDate("original");
+    setTriDate("original"); // réinitialise l'autre tri.
   }
 
-  // Toggle tri par date
+  /*
+   * Toggle du tri par date.
+   * - original -> plus récents
+   * - recents -> plus anciens
+   * - anciens -> retour à l'original
+   */
   function toggleTriDate() {
     let nouvelOrdre;
     if (triDate === "original") {
@@ -54,17 +72,20 @@ function ListeCommentaires({ commentaires, setCommentaires }) {
       setCommentaires([...commentairesInitiaux]);
     }
     setTriDate(nouvelOrdre);
-    // Réinitialiser le tri par nom
-    setTriNom("original");
+    setTriNom("original"); // réinitialise l'autre tri.
   }
 
   return (
     <div className="ListeCommentaires">
       <h2>Commentaires</h2>
-      <div>
-        <Bouton texte="A → Z" onClick={toggleTriNom}></Bouton>
+
+      {/* Boutons de tri */}
+      <div className="boutons-tri">
+        <Bouton texte="A → Z" onClick={toggleTriNom} />
         <Bouton texte="Date" onClick={toggleTriDate} />
       </div>
+
+      {/* Liste des commentaires avec animations */}
       <AnimatePresence>
         {commentaires.map((commentaire) => (
           <Commentaire
@@ -74,7 +95,8 @@ function ListeCommentaires({ commentaires, setCommentaires }) {
           />
         ))}
       </AnimatePresence>
-      <p>Fin de la liste de commentaire</p>
+
+      <p className="fin-liste">Fin de la liste de commentaires</p>
     </div>
   );
 }

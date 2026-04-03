@@ -7,7 +7,6 @@ import Commentaires from "./Commentaires";
 import Plebiscite from "./Plebiscite";
 
 function Principal(props) {
-  // Fonction ici
   return (
     <main className="Principal">
       <section id="hero" className="hero">

@@ -1,14 +1,12 @@
 import "./Commentaire.css";
 import IconButton from "@mui/material/IconButton";
 import DeleteIcon from "@mui/icons-material/Delete";
-import ListeCommentaires from "./ListeCommentaires";
-import { motion, AnimatePresence } from "motion/react";
+import { motion } from "framer-motion";
 
 function Commentaire({ id, pseudo, texte, supprimerCommentaire }) {
-  // Changer format de date pour que le mois affiche en lettres
   const date = new Date(id).toLocaleDateString("fr-CA", {
     year: "numeric",
-    month: "2-digit",
+    month: "long",
     day: "2-digit",
   });
   return (

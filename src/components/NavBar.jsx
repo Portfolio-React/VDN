@@ -1,3 +1,8 @@
+/**
+ * Composant NavBar
+ * Barre de navigation responsive avec bouton burger.
+ */
+
 import { useState } from "react";
 import "./NavBar.css";
 
@@ -10,10 +15,12 @@ function NavBar() {
 
   return (
     <div className="NavBar">
+      {/* Bouton burger pour mobile */}
       <button className="burger" onClick={basculerMenu}>
         <i className="fa-solid fa-bars"></i>
       </button>
 
+      {/* Navigation principale */}
       <nav className="navBar">
         <ul className={`nav-liens ${menuOuvert ? "active" : ""}`}>
           <li>
