@@ -108,11 +108,15 @@ article {
 .cadreImg {
   width: 250px;
   height: 250px;
-  background-color: var(--glaucous);
 }
 
-.temporaire {
+.item {
+  border-radius: 25%;
   width: 100%;
   text-align: center;
+}
+
+.item img {
+  border-radius: 10px;
 }
 /* ---------------------- FIN IMAGES ----------------------- */

@@ -17,7 +17,7 @@
   align-items: center;
   width: 100%;
   margin: 0 auto;
-  background-color: var(--clr-5);
+  /* background-color: var(--clr-5); */
   font-family: var(--font-sous-titre);
   aspect-ratio: auto 16 / 9;
 } /* -------------------- FIN MOBILE --------------------- */
