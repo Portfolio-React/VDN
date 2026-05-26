@@ -1,13 +1,13 @@
 /**
  * Composant Synopsis
- * Contenu narratif du jeu avec images temporaires à venir.
+ * Contenu narratif du jeu.
  */
 
 import "./Synopsis.css";
 
 function Synopsis(props) {
   return (
-    <article className="Synopsis">
+    <article className='Synopsis'>
       <p>
         Il y a des milliers d'années, une météorite de glace s'est écrasée sur
         la planète, provoquant une montée des eaux et la chute des civilisation.
@@ -19,11 +19,18 @@ function Synopsis(props) {
         les ruines sous-marines pour retrouver la météorite.
       </p>
 
-      <div className="item">
-        <div className="temporaire">Image à venir</div>
+      <div className='item'>
+        <img
+          src='./images/vdn-synopsis-img1.png'
+          alt='Aïron et Maxina'
+        />
       </div>
-      <div className="item">
-        <div className="temporaire">Image à venir</div>
+
+      <div className='item'>
+        <img
+          src='./images/vdn-synopsis-img3.png'
+          alt='Aïron et Maxina'
+        />
       </div>
 
       <p>
@@ -36,6 +43,7 @@ function Synopsis(props) {
         Gilvex accepta. Mais Tartarus prit le contrôle, remonta à la surface… et
         commença sa conquête.
       </p>
+
       <p>
         Les deux porteurs de cristaux s'unirent contre lui et réussirent à
         sceller Tartarus toujours dans le corps de Gilvex au fond de l'océan.
@@ -45,11 +53,18 @@ function Synopsis(props) {
         tenté de le vaincre… mais aucun n'a réussi à l'anéantir définitivement.
       </p>
 
-      <div className="item">
-        <div className="temporaire">Image à venir</div>
+      <div className='item'>
+        <img
+          src='./images/vdn-synopsis-img2.png'
+          alt='Gilvex Aïron et Maxina'
+        />
       </div>
-      <div className="item">
-        <div className="temporaire">Image à venir</div>
+
+      <div className='item'>
+        <img
+          src='./images/vdn-synopsis-img4.png'
+          alt='Gilvex et armée'
+        />
       </div>
 
       <p>
