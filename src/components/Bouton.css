@@ -17,6 +17,8 @@
   color: #c9e7cf;
   font-family: "Righteous", sans-serif;
   border: #0a403e outset 3px;
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .btn:hover {
@@ -25,14 +27,6 @@
   box-shadow: 0 0 5px 0.5px;
 }
 
-.btn:link,
-.btn:visited {
-  border-style: inset;
-  border-color: #041919;
-  box-shadow: 0 0 0px 0px;
-  color: #041919;
-  background: radial-gradient(circle, rgb(7, 47, 45) 0%, rgb(8, 38, 37) 100%);
-}
 .btn:active {
   color: #041919;
   background: radial-gradient(circle, rgb(7, 47, 45) 0%, rgb(8, 38, 37) 100%);

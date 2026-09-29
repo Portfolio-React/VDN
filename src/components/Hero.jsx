@@ -17,25 +17,40 @@ function Hero() {
   ];
 
   return (
-    <div className="Hero">
+    <div className='Hero'>
       {/* Vidéo de fond */}
-      <video className="video-bg" autoPlay loop muted playsInline>
-        <source src="/h26-tp1-skyler/videos/nexus.mp4" type="video/mp4" />
+      <video
+        className='video-bg'
+        autoPlay
+        loop
+        muted
+        playsInline
+      >
+        <source
+          src='/h26-tp1-skyler/videos/nexus.mp4'
+          type='video/mp4'
+        />
       </video>
 
       {/* Liste des étiquettes */}
-      <div className="etiquettes">
+      <div className='etiquettes'>
         {etiquettes.map((etiquette, index) => (
-          <span className="etiquette" key={index}>
+          <span
+            className='etiquette'
+            key={index}
+          >
             {etiquette}
           </span>
         ))}
       </div>
 
-      <div className="hero-text">
+      <div className='hero-text'>
         <h2>Télécharger la démo</h2>
 
-        <Bouton texte="JOUER" />
+        <Bouton
+          texte='JOUER'
+          href='https://itsspo0ks.itch.io/la-voie-du-nexus'
+        />
       </div>
     </div>
   );
