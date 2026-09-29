@@ -48,7 +48,7 @@ function Hero() {
         <h2>Télécharger la démo</h2>
 
         <Bouton
-          texte='JOUER'
+          texte='TÉLÉCHARGER'
           href='https://itsspo0ks.itch.io/la-voie-du-nexus'
         />
       </div>
