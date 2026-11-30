@@ -27,7 +27,7 @@ function Hero() {
         playsInline
       >
         <source
-          src='/h26-tp1-skyler/videos/nexus.mp4'
+          src={`${import.meta.env.BASE_URL}videos/nexus.mp4`}
           type='video/mp4'
         />
       </video>
