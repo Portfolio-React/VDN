@@ -1,6 +1,4 @@
-# 🎮 La Voie du Nexus — Site promotionnel
-
-> De l'univers vidéoludique à l'expérience Web.
+# 🎮 Site promotionnel de La Voie du Nexus
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -51,5 +49,3 @@ L'objectif était de transposer l'univers et l'identité visuelle du jeu dans un
 | **Date de remise** | 2 avril 2026                        |
 
 ---
-
-_Un projet à la croisée du développement Web, du design et de la création vidéoludique._
