@@ -5,4 +5,4 @@
 **Étudiant**: Skyler-Dominik England
 
 Lien:
-<a href="https://582-4pa.github.io/h26-tp1-skyler" target="_blank">La voie du Nexus</a>
+<a href="https://portfolio-react.github.io/VDN/" target="_blank">La voie du Nexus</a>
