@@ -8,14 +8,16 @@
   justify-content: space-between;
   position: relative;
   border-radius: 1rem;
+  width: 90%;
+  max-width: none;
+  margin: 0 auto;
+  box-sizing: border-box;
 }
 
 .video-bg {
   position: relative;
-  left: 0;
-  top: 0;
   z-index: 0;
-  width: 90%;
+  width: 100%;
   height: auto;
   border-radius: 1rem;
   object-fit: cover;
@@ -29,7 +31,6 @@
   top: 0;
   z-index: 1;
   width: 100%;
-  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
 }
 
 .hero-text,
@@ -44,7 +45,7 @@
   display: flex;
   align-items: center;
   position: absolute;
-  bottom: 5%;
+  bottom: calc(2vw + 5%);
 }
 
 .hero-text h2 {
@@ -55,7 +56,7 @@
   display: flex;
   justify-content: center;
   position: absolute;
-  top: 5%;
+  top: calc(2vw + 5%);
   gap: 0.3rem;
 }
 
@@ -77,7 +78,7 @@
 /* ------------------------------------------------------- */
 @media (min-width: 768px) {
   .Hero {
-    width: 100%;
+    width: 90%;
   }
 
   .hero-text {
@@ -92,16 +93,51 @@
 /* ------------------------------------------------------- */
 /*                 DESKTOP 1200px et plus                  */
 /* ------------------------------------------------------- */
+
 @media (min-width: 1200px) {
-  .video-bg {
+  .Hero {
+    --hero-padding: 10vw;
+
     width: 98%;
+    max-width: none;
+    margin: 0 auto;
+    padding: var(--hero-padding);
+    box-sizing: border-box;
+
+    background-image: url("images/hero-background.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-image:
+      linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+      url("images/hero-background.png");
+  }
+
+  .video-bg {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    border-radius: 1rem;
+    filter: drop-shadow(0px 0px 15px var(--clr-10));
+  }
+
+  .etiquettes {
+    top: calc(var(--hero-padding) + 1.5rem);
+  }
+
+  .hero-text {
+    bottom: calc(var(--hero-padding) + 1.5rem);
   }
 
   .hero-text h2 {
     font-size: 36px;
   }
+
   .etiquette {
     padding: 0.2rem 1rem;
     font-size: 1rem;
   }
-} /* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */
+}
+/* ------------ FIN REQUÊTE MÉDIA DESKTOP -------------- */
