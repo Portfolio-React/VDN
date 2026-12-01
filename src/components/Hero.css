@@ -103,8 +103,6 @@
     margin: 0 auto;
     padding: var(--hero-padding);
     box-sizing: border-box;
-
-    background-image: url("images/hero-background.png");
     background-position: center;
     background-repeat: no-repeat;
     background-size: 100% 100%;

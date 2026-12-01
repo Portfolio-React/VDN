@@ -7,9 +7,10 @@
   background-color: var(--clr-7);
 }
 
-.MuiTextField-root {
+.MuiOutlinedInput-root .MuiInputBase-input {
   width: 75vw;
   background-color: var(--clr-8);
+  color: var(--clr-6);
 }
 
 form {
